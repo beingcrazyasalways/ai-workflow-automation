@@ -1,25 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Workflow Automation Builder — Simulation Demo | Suryansh Thakur</title>
-<meta name="description" content="Design AI automation workflows visually: triggers, AI steps, actions and conditions — then simulate a run and estimate time saved. Front-end simulation, no live integrations.">
+<title>The Conveyor Works — AI Workflow Automation Builder | Suryansh Thakur</title>
+<meta name="description" content="Workshop No. 6 of The Builder's Atlas: design AI automation workflows visually — triggers, AI steps, actions and conditions — then simulate a run and estimate time saved. Front-end simulation, no live integrations.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'">
+<script src="theme-init.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<div class="atlas-strip">
+  <div class="wrap atlas-strip-inner">
+    <a class="atlas-brand" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer" aria-label="The Builder's Atlas — portfolio projects">
+      <svg class="compass" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle class="compass-ring" cx="20" cy="20" r="17"/><circle class="compass-ring-inner" cx="20" cy="20" r="11.5"/><path class="compass-tick" d="M20 2v5M20 33v5M2 20h5M33 20h5"/><text class="compass-st" x="20" y="24">ST</text></svg>
+      <span class="atlas-strip-text">Workshop No. 6 — a Suryansh Thakur build · Part of The Builder's Atlas</span>
+    </a>
+    <div class="atlas-strip-actions">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" aria-pressed="false">◐ Theme</button>
+      <a class="atlas-back" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer">← Back to the Atlas</a>
+    </div>
+  </div>
+</div>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <div>
-      <p class="eyebrow">Portfolio demo · AI automation</p>
-      <h1>AI Workflow <span class="grad">Automation Builder</span></h1>
+      <p class="eyebrow">Workshop No. 6 · The Conveyor Works — AI automation</p>
+      <h1 class="stamp-in">AI Workflow <span class="grad">Automation Builder</span></h1>
       <p class="subtitle">Design an automation visually — trigger, AI steps, actions, conditions — then simulate a run and see how much time it could save.</p>
       <p class="sim-badge">Front-end simulation · no real AI or integrations connected</p>
     </div>
-    <a class="back-link" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/">← Back to portfolio</a>
   </div>
 </header>
 
@@ -46,6 +61,8 @@
     </div>
     <p class="hint">Loading a template replaces the current flow. You can then add, remove, reorder and edit any step.</p>
   </section>
+
+  <div class="route-divider" aria-hidden="true"></div>
 
   <div class="layout">
     <!-- Library -->
@@ -76,7 +93,7 @@
         </label>
         <p class="hint">The budget drives Condition steps (e.g. “If budget &gt; ₹25k”). All run results are labelled <em>(simulated)</em>.</p>
         <button type="button" id="runBtn" class="primary-btn">▶ Run workflow (simulation)</button>
-        <div id="progressWrap" class="progress-wrap" style="display:none">
+        <div id="progressWrap" class="progress-wrap">
           <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
           <p id="progressLabel" class="hint">Ready</p>
         </div>
@@ -116,6 +133,8 @@
     </div>
   </div>
 
+  <div class="route-divider" aria-hidden="true"></div>
+
   <section class="panel explainer">
     <h2>How this demo works (honestly)</h2>
     <div class="explainer-grid">
@@ -126,10 +145,18 @@
   </section>
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer atlas-footer">
   <div class="wrap">
-    <p>Built by Suryansh Thakur · Simulation demo — steps are modelled client-side, not connected to live tools.</p>
-    <p><a href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/">beingcrazyasalways.github.io/Suryansh-Portfolio</a></p>
+    <p>Built by Suryansh Thakur — front-end demo, runs entirely in your browser. Part of The Builder's Atlas.</p>
+    <p class="footer-links">
+      <a href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer">Portfolio — The Builder's Atlas</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/beingcrazyasalways/ai-workflow-automation" rel="noopener noreferrer">GitHub — ai-workflow-automation</a>
+      <span class="palette-dots" aria-label="Demo palette: signal mint accent on the Midnight Atlas base">
+        <span class="palette-dot dot-swatch-accent"></span><span class="palette-dot dot-swatch-text"></span><span class="palette-dot dot-swatch-muted"></span><span class="palette-dot dot-swatch-line"></span>
+      </span>
+    </p>
+    <p class="muted">Simulation demo — steps are modelled client-side, not connected to live tools.</p>
   </div>
 </footer>
 <script src="app.js"></script>
