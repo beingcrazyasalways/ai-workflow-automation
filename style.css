@@ -20,12 +20,12 @@ html{font-size:16px;scroll-behavior:smooth}
 html,body{overflow-x:hidden}
 body{
   margin:0;background:var(--bg);color:var(--text);
-  font-family:"Chakra Petch",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-family:"Chakra Petch",system-ui,-apple-system,"Segoe UI",Roboto,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
   line-height:1.55;font-size:1rem;
 }
 img,svg{max-width:100%}
 .wrap{width:min(1100px,calc(100% - 2rem));margin-inline:auto}
-h1,h2,h3{font-family:"Chakra Petch",sans-serif;line-height:1.2;margin:0}
+h1,h2,h3{font-family:"Chakra Petch","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",sans-serif;line-height:1.2;margin:0}
 h1{font-size:clamp(1.9rem,4.5vw,3rem);font-weight:700;letter-spacing:.01em}
 h2{font-size:clamp(1.1rem,2vw,1.3rem);font-weight:600;margin-bottom:.6rem}
 h3{font-size:1rem;font-weight:600}
@@ -37,7 +37,7 @@ a{color:var(--text)}
 .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--muted);font-weight:600;margin:0}
 .eyebrow::before{content:"";display:inline-block;width:22px;height:3px;background:var(--accent);vertical-align:middle;margin-right:8px;border-radius:2px}
 .subtitle{color:var(--muted);max-width:640px;font-size:clamp(.95rem,1.6vw,1.05rem)}
-.sim-badge{display:inline-block;margin-top:10px;padding:7px 12px;border:1px solid var(--warn);background:color-mix(in srgb,var(--warn) 10%,var(--panel));color:var(--warn);border-radius:999px;font-size:.8rem;font-weight:600;font-family:"IBM Plex Mono",monospace}
+.sim-badge{display:inline-block;margin-top:10px;padding:7px 12px;border:1px solid var(--warn);background:color-mix(in srgb,var(--warn) 10%,var(--panel));color:var(--warn);border-radius:999px;font-size:.8rem;font-weight:600;font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace}
 
 /* Stamp-in title */
 @keyframes stampIn{0%{opacity:0;transform:scale(1.35) rotate(-2deg)}60%{opacity:1;transform:scale(.98) rotate(.4deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
@@ -51,7 +51,7 @@ a{color:var(--text)}
 .compass-ring{fill:none;stroke:var(--accent);stroke-width:2}
 .compass-ring-inner{fill:none;stroke:var(--line);stroke-width:1.5}
 .compass-tick{stroke:var(--accent);stroke-width:2;stroke-linecap:round}
-.compass-st{fill:var(--text);font-family:"Chakra Petch",sans-serif;font-size:10px;font-weight:700;text-anchor:middle}
+.compass-st{fill:var(--text);font-family:"Chakra Petch","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",sans-serif;font-size:10px;font-weight:700;text-anchor:middle}
 .atlas-strip-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .theme-toggle,.atlas-back{
   display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;
@@ -100,7 +100,7 @@ main{padding:24px 0 40px}
 
 /* Library */
 .lib-group{margin-bottom:16px}
-.lib-group h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-weight:600}
+.lib-group h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace;font-weight:600}
 .dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
 .lib-item{
   width:100%;display:flex;gap:10px;align-items:center;text-align:left;padding:10px 12px;margin-bottom:8px;min-height:44px;
@@ -141,7 +141,7 @@ main{padding:24px 0 40px}
 .step-head{flex:1;min-width:0}
 .step-head p{color:var(--muted);font-size:.83rem;margin:2px 0 0}
 .badge{
-  font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;
+  font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;
   padding:4px 9px;border:1px solid var(--line) !important;border-radius:999px;white-space:nowrap;
   color:var(--text) !important;background:var(--raised) !important;
 }
@@ -153,14 +153,14 @@ main{padding:24px 0 40px}
 .branch.chosen{color:var(--on-accent);background:var(--warn);border-color:var(--warn);font-weight:700}
 .step-controls{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap}
 .mins{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:6px}
-.mins input{width:64px;min-height:44px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-family:"IBM Plex Mono",monospace}
+.mins input{width:64px;min-height:44px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace}
 .spacer{flex:1}
 .icon-btn{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--raised);color:var(--text);cursor:pointer;font-size:.95rem;box-shadow:0 2px 0 rgba(0,0,0,.3)}
 .icon-btn:hover:not(:disabled){border-color:var(--accent)}
 .icon-btn:active:not(:disabled){transform:translateY(1px)}
 .icon-btn:disabled{opacity:.35;cursor:not-allowed}
 .icon-btn.danger:hover{background:color-mix(in srgb,var(--danger) 14%,var(--panel));color:var(--danger)}
-.done-mark{color:var(--ok);font-size:.8rem;font-weight:600;font-family:"IBM Plex Mono",monospace}
+.done-mark{color:var(--ok);font-size:.8rem;font-weight:600;font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace}
 
 /* Run / estimator / save */
 .field{display:flex;flex-direction:column;gap:6px;font-size:.88rem;margin-bottom:12px;min-width:0}
@@ -188,8 +188,8 @@ input:focus{outline:3px solid var(--focus);outline-offset:1px;border-color:trans
 .progress-wrap{display:none;margin-top:14px}
 .progress-track{height:10px;border-radius:999px;background:var(--raised);overflow:hidden;border:1px solid var(--line)}
 .progress-bar{height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .35s ease}
-.subhead{margin:18px 0 8px;font-size:.95rem;font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
-.log{list-style:none;margin:0;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;max-height:300px;overflow:auto;font-size:.82rem;font-family:"IBM Plex Mono",monospace}
+.subhead{margin:18px 0 8px;font-size:.95rem;font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace;text-transform:uppercase;letter-spacing:.06em}
+.log{list-style:none;margin:0;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;max-height:300px;overflow:auto;font-size:.82rem;font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace}
 .log li{padding:5px 0;border-bottom:1px dashed var(--line);word-break:break-word}
 .log li:last-child{border-bottom:none}
 .log time{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:6px}
@@ -200,7 +200,7 @@ input:focus{outline:3px solid var(--focus);outline-offset:1px;border-color:trans
 .est-inputs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .est-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:6px 0}
 .stat{background:color-mix(in srgb,var(--accent) 9%,var(--panel));border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;padding:12px;text-align:center}
-.stat span{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-family:"IBM Plex Mono",monospace}
+.stat span{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace}
 .stat strong{font-size:1.35rem;font-variant-numeric:tabular-nums}
 .bars{margin-top:14px;display:flex;flex-direction:column;gap:10px}
 .bar-row{display:grid;grid-template-columns:76px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:.82rem}
@@ -219,7 +219,7 @@ input:focus{outline:3px solid var(--focus);outline-offset:1px;border-color:trans
 .explainer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .explainer-grid p{color:var(--muted);font-size:.9rem}
 .explainer-grid strong{color:var(--text)}
-code{background:var(--raised);border:1px solid var(--line);padding:1px 6px;border-radius:6px;font-size:.85em;font-family:"IBM Plex Mono",monospace}
+code{background:var(--raised);border:1px solid var(--line);padding:1px 6px;border-radius:6px;font-size:.85em;font-family:"IBM Plex Mono","Hiragino Kaku Gothic ProN","Noto Sans JP",monospace}
 
 /* Footer */
 .site-footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:.88rem}
@@ -263,4 +263,20 @@ code{background:var(--raised);border:1px solid var(--line);padding:1px 6px;borde
   html{scroll-behavior:auto}
   .stamp-in{animation:none}
   *{transition:none !important}
+}
+
+/* Language switcher + Japanese layout safety */
+.lang-switch{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--panel);overflow:hidden;box-shadow:0 3px 0 rgba(0,0,0,.35)}
+.lang-btn{min-height:44px;min-width:44px;padding:8px 14px;border:none;background:transparent;color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+.lang-btn[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.lang-btn:hover{color:var(--text)}
+.lang-btn[aria-pressed="true"]:hover{color:var(--on-accent)}
+.step-head p,.step-head h3,.lib-text small,.hint,.subtitle,.template-card span,.log li{overflow-wrap:break-word}
+:root[data-lang="ja"] body{line-height:1.7}
+:root[data-lang="ja"] .eyebrow{letter-spacing:.06em}
+:root[data-lang="ja"] h1{letter-spacing:0}
+@media(max-width:480px){
+  .atlas-strip-actions{width:100%}
+  .lang-btn{padding:8px 10px}
+  .theme-toggle,.atlas-back{padding:8px 10px}
 }

@@ -66,3 +66,9 @@ Then visit `http://localhost:8000`.
 ---
 
 Built by Suryansh Thakur · Simulation demo — steps are modelled client-side, not connected to live tools. · [Portfolio](https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects)
+
+## Languages / 言語
+
+English and Japanese (日本語) are supported. Use the EN / 日本語 switcher in the top strip, or open the demo with `?lang=ja` (English: `?lang=en`). The choice is remembered in your browser (`localStorage` key `atlas-lang`). Simulation results stay labelled as simulated in both languages, amounts stay in Indian rupees (₹), and flow names you type are never translated.
+
+英語と日本語に対応しています。上部の EN / 日本語 スイッチャー、または `?lang=ja` 付きのURLで切り替えられます。選択はブラウザ（`localStorage` の `atlas-lang`）に保存されます。シミュレーション結果は両言語ともシミュレーションと明示され、金額はインドルピー（₹）のまま、入力したフロー名は翻訳されません。

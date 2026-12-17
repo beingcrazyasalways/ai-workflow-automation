@@ -1,28 +1,43 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Conveyor Works — AI Workflow Automation Builder | Suryansh Thakur</title>
-<meta name="description" content="Workshop No. 6 of The Builder's Atlas: design AI automation workflows visually — triggers, AI steps, actions and conditions — then simulate a run and estimate time saved. Front-end simulation, no live integrations.">
+<title data-i18n-meta="meta.title">The Conveyor Works — AI Workflow Automation Builder | Suryansh Thakur</title>
+<meta name="description" data-i18n-meta="meta.description" content="Workshop No. 6 of The Builder's Atlas: design AI automation workflows visually — triggers, AI steps, actions and conditions — then simulate a run and estimate time saved. Front-end simulation, no live integrations.">
+<meta property="og:type" content="website">
+<meta property="og:title" data-i18n-meta="meta.ogTitle" content="The Conveyor Works — AI Workflow Automation Builder">
+<meta property="og:description" data-i18n-meta="meta.ogDescription" content="Front-end simulation: design an AI automation workflow, simulate a run, and estimate time saved. No real AI or integrations connected.">
+<meta property="og:url" content="https://beingcrazyasalways.github.io/ai-workflow-automation/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" data-i18n-meta="meta.ogTitle" content="The Conveyor Works — AI Workflow Automation Builder">
+<meta name="twitter:description" data-i18n-meta="meta.ogDescription" content="Front-end simulation: design an AI automation workflow, simulate a run, and estimate time saved. No real AI or integrations connected.">
+<link rel="canonical" href="https://beingcrazyasalways.github.io/ai-workflow-automation/">
+<link rel="alternate" hreflang="en" href="https://beingcrazyasalways.github.io/ai-workflow-automation/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://beingcrazyasalways.github.io/ai-workflow-automation/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://beingcrazyasalways.github.io/ai-workflow-automation/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'">
-<script src="theme-init.js?v=2"></script>
+<script src="theme-init.js?v=3"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
 <div class="atlas-strip">
   <div class="wrap atlas-strip-inner">
-    <a class="atlas-brand" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer" aria-label="The Builder's Atlas — portfolio projects">
+    <a class="atlas-brand" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer" data-i18n-attr="aria-label:common.brandAria" aria-label="The Builder's Atlas — portfolio projects">
       <svg class="compass" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle class="compass-ring" cx="20" cy="20" r="17"/><circle class="compass-ring-inner" cx="20" cy="20" r="11.5"/><path class="compass-tick" d="M20 2v5M20 33v5M2 20h5M33 20h5"/><text class="compass-st" x="20" y="24">ST</text></svg>
-      <span class="atlas-strip-text">Workshop No. 6 — a Suryansh Thakur build · Part of The Builder's Atlas</span>
+      <span class="atlas-strip-text" data-i18n="common.stripText">Workshop No. 6 — a Suryansh Thakur build · Part of The Builder's Atlas</span>
     </a>
     <div class="atlas-strip-actions">
-      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" aria-pressed="false">◐ Theme</button>
-      <a class="atlas-back" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer">← Back to the Atlas</a>
+      <div class="lang-switch" role="group" aria-label="Language / 言語">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" data-i18n-attr="aria-label:common.themeAria" aria-label="Toggle light and dark theme" aria-pressed="false">◐ <span data-i18n="common.theme">Theme</span></button>
+      <a class="atlas-back" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer" data-i18n="common.backToAtlas">← Back to the Atlas</a>
     </div>
   </div>
 </div>
@@ -30,10 +45,10 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <div>
-      <p class="eyebrow">Workshop No. 6 · The Conveyor Works — AI automation</p>
-      <h1 class="stamp-in">AI Workflow <span class="grad">Automation Builder</span></h1>
-      <p class="subtitle">Design an automation visually — trigger, AI steps, actions, conditions — then simulate a run and see how much time it could save.</p>
-      <p class="sim-badge">Front-end simulation · no real AI or integrations connected</p>
+      <p class="eyebrow" data-i18n="header.eyebrow">Workshop No. 6 · The Conveyor Works — AI automation</p>
+      <h1 class="stamp-in" data-i18n-html="header.title">AI Workflow <span class="grad">Automation Builder</span></h1>
+      <p class="subtitle" data-i18n="header.subtitle">Design an automation visually — trigger, AI steps, actions, conditions — then simulate a run and see how much time it could save.</p>
+      <p class="sim-badge" data-i18n="header.simBadge">Front-end simulation · no real AI or integrations connected</p>
     </div>
   </div>
 </header>
@@ -42,24 +57,24 @@
   <!-- Templates -->
   <section class="panel" aria-labelledby="tpl-title">
     <div class="panel-head">
-      <h2 id="tpl-title">Start from a template</h2>
-      <button type="button" id="clearBtn" class="ghost-btn">Clear flow</button>
+      <h2 id="tpl-title" data-i18n="tpl.title">Start from a template</h2>
+      <button type="button" id="clearBtn" class="ghost-btn" data-i18n="tpl.clear">Clear flow</button>
     </div>
     <div class="templates">
       <button type="button" class="template-card" data-template="lead-autopilot">
-        <strong>Lead Follow-up Autopilot</strong>
-        <span>New lead → AI qualify → CRM update → WhatsApp follow-up → Create call task</span>
+        <strong data-i18n="template.lead-autopilot.name">Lead Follow-up Autopilot</strong>
+        <span data-i18n="template.lead-autopilot.flow">New lead → AI qualify → CRM update → WhatsApp follow-up → Create call task</span>
       </button>
       <button type="button" class="template-card" data-template="ticket-triage">
-        <strong>Support Ticket Triage</strong>
-        <span>New ticket → AI classify intent → AI draft reply → Assign priority → Notify agent</span>
+        <strong data-i18n="template.ticket-triage.name">Support Ticket Triage</strong>
+        <span data-i18n="template.ticket-triage.flow">New ticket → AI classify intent → AI draft reply → Assign priority → Notify agent</span>
       </button>
       <button type="button" class="template-card" data-template="content-repurposing">
-        <strong>Content Repurposing</strong>
-        <span>Blog published → AI summarise → Generate social posts → Schedule calendar → Track engagement</span>
+        <strong data-i18n="template.content-repurposing.name">Content Repurposing</strong>
+        <span data-i18n="template.content-repurposing.flow">Blog published → AI summarise → Generate social posts → Schedule calendar → Track engagement</span>
       </button>
     </div>
-    <p class="hint">Loading a template replaces the current flow. You can then add, remove, reorder and edit any step.</p>
+    <p class="hint" data-i18n="tpl.hint">Loading a template replaces the current flow. You can then add, remove, reorder and edit any step.</p>
   </section>
 
   <div class="route-divider" aria-hidden="true"></div>
@@ -67,16 +82,16 @@
   <div class="layout">
     <!-- Library -->
     <aside class="panel" aria-labelledby="lib-title">
-      <h2 id="lib-title">Step library</h2>
-      <p class="hint">Click a step to add it to the end of your flow.</p>
+      <h2 id="lib-title" data-i18n="lib.title">Step library</h2>
+      <p class="hint" data-i18n="lib.hint">Click a step to add it to the end of your flow.</p>
       <div id="library"></div>
     </aside>
 
     <!-- Flow -->
     <section class="panel flow-panel" aria-labelledby="flow-title">
       <div class="panel-head">
-        <h2 id="flow-title">Your workflow</h2>
-        <span class="hint">Reorder with ↑ ↓ · edit “min saved” per step</span>
+        <h2 id="flow-title" data-i18n="flow.title">Your workflow</h2>
+        <span class="hint" data-i18n="flow.hint">Reorder with ↑ ↓ · edit “min saved” per step</span>
       </div>
       <div id="validation" class="validation" aria-live="polite"></div>
       <div id="flow" class="flow"></div>
@@ -85,50 +100,50 @@
     <!-- Right column -->
     <div class="side-col">
       <section class="panel" aria-labelledby="run-title">
-        <h2 id="run-title">Run simulation</h2>
+        <h2 id="run-title" data-i18n="run.title">Run simulation</h2>
         <label class="field">
-          <span>Simulated lead budget: <strong id="budgetVal">₹35,000</strong></span>
+          <span><span data-i18n="run.budgetLabel">Simulated lead budget:</span> <strong id="budgetVal">₹35,000</strong></span>
           <input type="range" id="budgetSlider" min="5000" max="100000" step="1000" value="35000">
           <small id="budgetPath">→ would take the fast-track path</small>
         </label>
-        <p class="hint">The budget drives Condition steps (e.g. “If budget &gt; ₹25k”). All run results are labelled <em>(simulated)</em>.</p>
-        <button type="button" id="runBtn" class="primary-btn">▶ Run workflow (simulation)</button>
+        <p class="hint" data-i18n-html="run.budgetHintHtml">The budget drives Condition steps (e.g. “If budget &gt; ₹25k”). All run results are labelled <em>(simulated)</em>.</p>
+        <button type="button" id="runBtn" class="primary-btn" data-i18n="run.button">▶ Run workflow (simulation)</button>
         <div id="progressWrap" class="progress-wrap">
           <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
           <p id="progressLabel" class="hint">Ready</p>
         </div>
-        <h3 class="subhead">Live run log</h3>
-        <ul id="log" class="log"><li class="log-empty">No run yet — press “Run workflow” to simulate.</li></ul>
+        <h3 class="subhead" data-i18n="run.logTitle">Live run log</h3>
+        <ul id="log" class="log"><li class="log-empty" data-i18n="run.logEmpty">No run yet — press “Run workflow” to simulate.</li></ul>
       </section>
 
       <section class="panel" aria-labelledby="est-title">
-        <h2 id="est-title">Time-saved estimator</h2>
+        <h2 id="est-title" data-i18n="est.title">Time-saved estimator</h2>
         <div class="est-inputs">
-          <label class="field"><span>Runs per week</span><input type="number" id="runsPerWeek" min="0" max="10000" value="25"></label>
-          <label class="field"><span>Minutes per manual run</span><input type="number" id="manualMinutes" min="0" max="600" value="30"></label>
+          <label class="field"><span data-i18n="est.runsPerWeek">Runs per week</span><input type="number" id="runsPerWeek" min="0" max="10000" value="25"></label>
+          <label class="field"><span data-i18n="est.manualMinutes">Minutes per manual run</span><input type="number" id="manualMinutes" min="0" max="600" value="30"></label>
         </div>
         <div class="est-grid">
-          <div class="stat"><span>Saved / week</span><strong id="estSavedWeek">—</strong></div>
-          <div class="stat"><span>Saved / month</span><strong id="estSavedMonth">—</strong></div>
+          <div class="stat"><span data-i18n="est.savedWeek">Saved / week</span><strong id="estSavedWeek">—</strong></div>
+          <div class="stat"><span data-i18n="est.savedMonth">Saved / month</span><strong id="estSavedMonth">—</strong></div>
         </div>
         <p id="estPerRun" class="hint"></p>
         <p id="estCapped" class="hint warn-text"></p>
         <div class="bars">
-          <div class="bar-row"><span>Manual</span><div class="bar-track"><div id="barManual" class="bar manual"></div></div><strong id="barManualVal">—</strong></div>
-          <div class="bar-row"><span>Automated</span><div class="bar-track"><div id="barAuto" class="bar auto"></div></div><strong id="barAutoVal">—</strong></div>
+          <div class="bar-row"><span data-i18n="est.manual">Manual</span><div class="bar-track"><div id="barManual" class="bar manual"></div></div><strong id="barManualVal">—</strong></div>
+          <div class="bar-row"><span data-i18n="est.automated">Automated</span><div class="bar-track"><div id="barAuto" class="bar auto"></div></div><strong id="barAutoVal">—</strong></div>
         </div>
-        <p class="hint">Estimate = sum of step “minutes saved” (capped at the manual time) × runs. Month = week × 52/12. Illustrative, not a guarantee.</p>
+        <p class="hint" data-i18n="est.hint">Estimate = sum of step “minutes saved” (capped at the manual time) × runs. Month = week × 52/12. Illustrative, not a guarantee.</p>
       </section>
 
       <section class="panel" aria-labelledby="save-title">
-        <h2 id="save-title">Save, load &amp; export</h2>
+        <h2 id="save-title" data-i18n="save.title">Save, load &amp; export</h2>
         <div class="save-row">
-          <input type="text" id="flowName" placeholder="Flow name, e.g. My lead flow" maxlength="60">
-          <button type="button" id="saveBtn" class="secondary-btn">Save</button>
+          <input type="text" id="flowName" data-i18n-attr="placeholder:save.namePlaceholder" placeholder="Flow name, e.g. My lead flow" maxlength="60">
+          <button type="button" id="saveBtn" class="secondary-btn" data-i18n="save.save">Save</button>
         </div>
         <ul id="savedList" class="saved-list"></ul>
-        <button type="button" id="exportBtn" class="secondary-btn full">⬇ Export flow as JSON</button>
-        <p class="hint">Saved flows live in this browser’s localStorage only.</p>
+        <button type="button" id="exportBtn" class="secondary-btn full" data-i18n="save.export">⬇ Export flow as JSON</button>
+        <p class="hint" data-i18n="save.hint">Saved flows live in this browser’s localStorage only.</p>
       </section>
     </div>
   </div>
@@ -136,29 +151,30 @@
   <div class="route-divider" aria-hidden="true"></div>
 
   <section class="panel explainer">
-    <h2>How this demo works (honestly)</h2>
+    <h2 data-i18n="explainer.title">How this demo works (honestly)</h2>
     <div class="explainer-grid">
-      <p><strong>What’s real:</strong> the visual builder, validation (a flow must start with a trigger), reordering, the time-saved maths, localStorage save/load and JSON export — all genuine front-end logic you can inspect in <code>app.js</code>.</p>
-      <p><strong>What’s simulated:</strong> the “AI” steps and integrations. Scores, drafts and messages are generated client-side with simple deterministic rules and labelled <em>(simulated)</em>. No AI model, CRM, WhatsApp or email service is connected.</p>
-      <p><strong>Why build it:</strong> to show how I’d design an automation before wiring it to live tools — map the trigger, the decision points and the time saved, then connect real APIs step by step.</p>
+      <p data-i18n-html="explainer.realHtml"><strong>What’s real:</strong> the visual builder, validation (a flow must start with a trigger), reordering, the time-saved maths, localStorage save/load and JSON export — all genuine front-end logic you can inspect in <code>app.js</code>.</p>
+      <p data-i18n-html="explainer.simHtml"><strong>What’s simulated:</strong> the “AI” steps and integrations. Scores, drafts and messages are generated client-side with simple deterministic rules and labelled <em>(simulated)</em>. No AI model, CRM, WhatsApp or email service is connected.</p>
+      <p data-i18n-html="explainer.whyHtml"><strong>Why build it:</strong> to show how I’d design an automation before wiring it to live tools — map the trigger, the decision points and the time saved, then connect real APIs step by step.</p>
     </div>
   </section>
 </main>
 
 <footer class="site-footer atlas-footer">
   <div class="wrap">
-    <p>Built by Suryansh Thakur — front-end demo, runs entirely in your browser. Part of The Builder's Atlas.</p>
+    <p data-i18n="common.footerBuilt">Built by Suryansh Thakur — front-end demo, runs entirely in your browser. Part of The Builder's Atlas.</p>
     <p class="footer-links">
-      <a href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer">Portfolio — The Builder's Atlas</a>
+      <a href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" rel="noopener noreferrer" data-i18n="common.footerPortfolio">Portfolio — The Builder's Atlas</a>
       <span aria-hidden="true">·</span>
       <a href="https://github.com/beingcrazyasalways/ai-workflow-automation" rel="noopener noreferrer">GitHub — ai-workflow-automation</a>
-      <span class="palette-dots" aria-label="Demo palette: signal mint accent on the Midnight Atlas base">
+      <span class="palette-dots" data-i18n-attr="aria-label:common.paletteAria" aria-label="Demo palette: signal mint accent on the Midnight Atlas base">
         <span class="palette-dot dot-swatch-accent"></span><span class="palette-dot dot-swatch-text"></span><span class="palette-dot dot-swatch-muted"></span><span class="palette-dot dot-swatch-line"></span>
       </span>
     </p>
-    <p class="muted">Simulation demo — steps are modelled client-side, not connected to live tools.</p>
+    <p class="muted" data-i18n="common.footerNote">Simulation demo — steps are modelled client-side, not connected to live tools.</p>
   </div>
 </footer>
-<script src="app.js?v=2"></script>
+<script src="i18n.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
