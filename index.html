@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Workflow Automation Builder — Simulation Demo | Suryansh Thakur</title>
+<meta name="description" content="Design AI automation workflows visually: triggers, AI steps, actions and conditions — then simulate a run and estimate time saved. Front-end simulation, no live integrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div>
+      <p class="eyebrow">Portfolio demo · AI automation</p>
+      <h1>AI Workflow <span class="grad">Automation Builder</span></h1>
+      <p class="subtitle">Design an automation visually — trigger, AI steps, actions, conditions — then simulate a run and see how much time it could save.</p>
+      <p class="sim-badge">Front-end simulation · no real AI or integrations connected</p>
+    </div>
+    <a class="back-link" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/">← Back to portfolio</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- Templates -->
+  <section class="panel" aria-labelledby="tpl-title">
+    <div class="panel-head">
+      <h2 id="tpl-title">Start from a template</h2>
+      <button type="button" id="clearBtn" class="ghost-btn">Clear flow</button>
+    </div>
+    <div class="templates">
+      <button type="button" class="template-card" data-template="lead-autopilot">
+        <strong>Lead Follow-up Autopilot</strong>
+        <span>New lead → AI qualify → CRM update → WhatsApp follow-up → Create call task</span>
+      </button>
+      <button type="button" class="template-card" data-template="ticket-triage">
+        <strong>Support Ticket Triage</strong>
+        <span>New ticket → AI classify intent → AI draft reply → Assign priority → Notify agent</span>
+      </button>
+      <button type="button" class="template-card" data-template="content-repurposing">
+        <strong>Content Repurposing</strong>
+        <span>Blog published → AI summarise → Generate social posts → Schedule calendar → Track engagement</span>
+      </button>
+    </div>
+    <p class="hint">Loading a template replaces the current flow. You can then add, remove, reorder and edit any step.</p>
+  </section>
+
+  <div class="layout">
+    <!-- Library -->
+    <aside class="panel" aria-labelledby="lib-title">
+      <h2 id="lib-title">Step library</h2>
+      <p class="hint">Click a step to add it to the end of your flow.</p>
+      <div id="library"></div>
+    </aside>
+
+    <!-- Flow -->
+    <section class="panel flow-panel" aria-labelledby="flow-title">
+      <div class="panel-head">
+        <h2 id="flow-title">Your workflow</h2>
+        <span class="hint">Reorder with ↑ ↓ · edit “min saved” per step</span>
+      </div>
+      <div id="validation" class="validation" aria-live="polite"></div>
+      <div id="flow" class="flow"></div>
+    </section>
+
+    <!-- Right column -->
+    <div class="side-col">
+      <section class="panel" aria-labelledby="run-title">
+        <h2 id="run-title">Run simulation</h2>
+        <label class="field">
+          <span>Simulated lead budget: <strong id="budgetVal">₹35,000</strong></span>
+          <input type="range" id="budgetSlider" min="5000" max="100000" step="1000" value="35000">
+          <small id="budgetPath">→ would take the fast-track path</small>
+        </label>
+        <p class="hint">The budget drives Condition steps (e.g. “If budget &gt; ₹25k”). All run results are labelled <em>(simulated)</em>.</p>
+        <button type="button" id="runBtn" class="primary-btn">▶ Run workflow (simulation)</button>
+        <div id="progressWrap" class="progress-wrap" style="display:none">
+          <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+          <p id="progressLabel" class="hint">Ready</p>
+        </div>
+        <h3 class="subhead">Live run log</h3>
+        <ul id="log" class="log"><li class="log-empty">No run yet — press “Run workflow” to simulate.</li></ul>
+      </section>
+
+      <section class="panel" aria-labelledby="est-title">
+        <h2 id="est-title">Time-saved estimator</h2>
+        <div class="est-inputs">
+          <label class="field"><span>Runs per week</span><input type="number" id="runsPerWeek" min="0" max="10000" value="25"></label>
+          <label class="field"><span>Minutes per manual run</span><input type="number" id="manualMinutes" min="0" max="600" value="30"></label>
+        </div>
+        <div class="est-grid">
+          <div class="stat"><span>Saved / week</span><strong id="estSavedWeek">—</strong></div>
+          <div class="stat"><span>Saved / month</span><strong id="estSavedMonth">—</strong></div>
+        </div>
+        <p id="estPerRun" class="hint"></p>
+        <p id="estCapped" class="hint warn-text"></p>
+        <div class="bars">
+          <div class="bar-row"><span>Manual</span><div class="bar-track"><div id="barManual" class="bar manual"></div></div><strong id="barManualVal">—</strong></div>
+          <div class="bar-row"><span>Automated</span><div class="bar-track"><div id="barAuto" class="bar auto"></div></div><strong id="barAutoVal">—</strong></div>
+        </div>
+        <p class="hint">Estimate = sum of step “minutes saved” (capped at the manual time) × runs. Month = week × 52/12. Illustrative, not a guarantee.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="save-title">
+        <h2 id="save-title">Save, load &amp; export</h2>
+        <div class="save-row">
+          <input type="text" id="flowName" placeholder="Flow name, e.g. My lead flow" maxlength="60">
+          <button type="button" id="saveBtn" class="secondary-btn">Save</button>
+        </div>
+        <ul id="savedList" class="saved-list"></ul>
+        <button type="button" id="exportBtn" class="secondary-btn full">⬇ Export flow as JSON</button>
+        <p class="hint">Saved flows live in this browser’s localStorage only.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="panel explainer">
+    <h2>How this demo works (honestly)</h2>
+    <div class="explainer-grid">
+      <p><strong>What’s real:</strong> the visual builder, validation (a flow must start with a trigger), reordering, the time-saved maths, localStorage save/load and JSON export — all genuine front-end logic you can inspect in <code>app.js</code>.</p>
+      <p><strong>What’s simulated:</strong> the “AI” steps and integrations. Scores, drafts and messages are generated client-side with simple deterministic rules and labelled <em>(simulated)</em>. No AI model, CRM, WhatsApp or email service is connected.</p>
+      <p><strong>Why build it:</strong> to show how I’d design an automation before wiring it to live tools — map the trigger, the decision points and the time saved, then connect real APIs step by step.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Built by Suryansh Thakur · Simulation demo — steps are modelled client-side, not connected to live tools.</p>
+    <p><a href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/">beingcrazyasalways.github.io/Suryansh-Portfolio</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
