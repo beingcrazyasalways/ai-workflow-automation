@@ -1,5 +1,12 @@
 # The Conveyor Works — AI Workflow Automation Builder
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-Open%20now-E9A13B?style=flat-square)](https://beingcrazyasalways.github.io/ai-workflow-automation/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) ![Last commit](https://img.shields.io/github/last-commit/beingcrazyasalways/ai-workflow-automation?style=flat-square)
+
+**▶ Try it live:** https://beingcrazyasalways.github.io/ai-workflow-automation/ — no install, runs in your browser.
+
+![AI Workflow Automation Builder screenshot](docs/screenshot.webp)
+
+
 **Workshop No. 6 of [The Builder's Atlas](https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects)** — a visual builder for designing AI automation workflows (triggers, AI steps, actions and conditions) with a simulated run and a time-saved estimator. Built as a portfolio demo by **Suryansh Thakur** (web developer · AI automation · Delhi NCR).
 
 **Live demo:** https://beingcrazyasalways.github.io/ai-workflow-automation/
@@ -72,3 +79,14 @@ Built by Suryansh Thakur · Simulation demo — steps are modelled client-side, 
 English and Japanese (日本語) are supported. Use the EN / 日本語 switcher in the top strip, or open the demo with `?lang=ja` (English: `?lang=en`). The choice is remembered in your browser (`localStorage` key `atlas-lang`). Simulation results stay labelled as simulated in both languages, amounts stay in Indian rupees (₹), and flow names you type are never translated.
 
 英語と日本語に対応しています。上部の EN / 日本語 スイッチャー、または `?lang=ja` 付きのURLで切り替えられます。選択はブラウザ（`localStorage` の `atlas-lang`）に保存されます。シミュレーション結果は両言語ともシミュレーションと明示され、金額はインドルピー（₹）のまま、入力したフロー名は翻訳されません。
+
+## Engineering notes
+
+- Workflows are built from a step library with stable UIDs, so reordering (`moveStep`) never breaks step identity or saved state.
+- Templates load as data (`loadTemplate`), making new starter workflows a content change, not a code change.
+- The time-saved estimator (`calculateTimeSaved`) models minutes saved per run × frequency, giving a defensible ROI figure per workflow.
+- Step names/descriptions localise through label functions while workflow structure stays language-neutral.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). Built by [Suryansh Thakur](https://github.com/beingcrazyasalways) as part of [The Builder's Atlas](https://beingcrazyasalways.github.io/Suryansh-Portfolio/).
